@@ -1,6 +1,6 @@
 # Azure Data Engineering Fundamentals
 
-A curated collection of screenshots documenting hands-on Azure Data Engineering activities, organized by topic and sorted chronologically.
+A curated collection of screenshots documenting hands-on Azure Data Engineering activities.
 
 ## 📁 Folder Structure
 
@@ -27,9 +27,3 @@ A curated collection of screenshots documenting hands-on Azure Data Engineering 
 - **Azure SQL Database & Server** – Table creation, Query Editor, Dataset configuration
 - **ADF Activities** – Copy Data, Data Flow, ForEach, Get Metadata, If Condition, Switch, Execute Pipeline, Fail, Wait, Set Variable, Append Variable, Validation
 - **ADF Transformations** – Filter, Sort, Derived Column, Select, Join, Conditional Split
-
-## 📸 Naming Convention
-
-Screenshots follow the format: `NN - Descriptive Name.png`
-- `NN` = two-digit sequential number within the folder
-- Files within each folder are ordered chronologically by capture time
